@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f9fc;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #2d2d2d;
+}
+
+.card {
+    background: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+button {
+    background: #4a90e2;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #357ABD;
+}
+
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.word-input {
+    font-size: 16px;
+    padding: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 200px;
+}
+
+.result {
+    margin-top: 20px;
+    background: #eef3fb;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 15px;
+}

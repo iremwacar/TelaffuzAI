@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Konuşma Terapisi Asistanı 🎤</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>🗣️ Konuşma Terapisi Asistanı</h1>
+    <div class="card">
+        <p><b>Hedef Kelime:</b></p>
+        <input id="target" type="text" value="merhaba" class="word-input">
+        <br><br>
+        <button id="recordBtn">🎙️ Kaydı Başlat</button>
+        <button id="stopBtn" disabled>⏹️ Kaydı Durdur</button>
+        <br><br>
+        <audio id="audioPlayer" controls style="display:none;"></audio>
+        <div class="result" id="resultBox"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
